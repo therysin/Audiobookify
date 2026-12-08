@@ -1,5 +1,6 @@
 {
-  "2.2": {
+
+  "2.3": {
     "version": 1,
     "title": "Use code INTCAST for 1 week free Supporter access",
     "body": "Rating really helps!",
@@ -10,35 +11,24 @@
     "frequency": "once"
   },
   
-  "2.1": {
+  "2.2": {
     "version": 2,
-    "title": "Version 2.2 now released",
-    "body": "Improved Intelligent Casting, Voiceover support etc",
+    "title": "Version 2.3 now released",
+    "body": "Improved Intelligent Casting, Orate, lots more",
     "link": {
-      "label": "Update",
+      "label": "Update & Review",
       "url": "https://apps.apple.com/app/id6781111784"
     },
     "frequency": "once"
   },
-  
- "2.0": {
-    "version": 7,
-    "title": "Version 2.2 now released",
-    "body": "Improved Intelligent Casting, Voiceover support etc",
+
+  "everyoneElse": {
+    "version": 2,
+    "title": "Version 2.3 now released",
+    "body": "Improved Intelligent Casting, Orate, lots more",
     "link": {
-      "label": "Update",
+      "label": "Update & Review",
       "url": "https://apps.apple.com/app/id6781111784"
-    },
-    "frequency": "once"
-  },
-  
-  "offrate_1.7": {
-    "version": 3,
-    "title": "Enjoying Audiobookify?",
-    "body": "Rating really helps!",
-    "link": {
-      "label": "Rate Audiobookify",
-      "url": "https://apps.apple.com/app/id6781111784?action=write-review"
     },
     "frequency": "once"
   },
