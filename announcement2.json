@@ -1,8 +1,8 @@
 {
 
-  "2.3": {
-    "version": 2,
-    "title": "Merry Christmas! Redeem code CHRISTMAS for 2 weeks free",
+  "2.4": {
+    "version": 0,
+    "title": "Thanks for checking out the app!",
     "body": "Rating really helps!",
     "link": {
       "label": "Rate",
@@ -11,9 +11,9 @@
     "frequency": "once"
   },
   
-  "2.2": {
-    "version": 2,
-    "title": "Version 2.3 now released",
+  "off_2.3": {
+    "version": 3,
+    "title": "Version 2.4 now released",
     "body": "Improved Intelligent Casting, Orate, lots more",
     "link": {
       "label": "Update & Review",
@@ -23,9 +23,9 @@
   },
 
   "everyoneElse": {
-    "version": 2,
-    "title": "Version 2.3 now released",
-    "body": "Improved Intelligent Casting, Orate, lots more",
+    "version": 3,
+    "title": "Version 2.4 now released",
+    "body": "Word level highlighting for Orate and more",
     "link": {
       "label": "Update & Review",
       "url": "https://apps.apple.com/app/id6781111784"
@@ -43,6 +43,8 @@
     },
     "frequency": "once"
   }
+
+}
   
   
 }
